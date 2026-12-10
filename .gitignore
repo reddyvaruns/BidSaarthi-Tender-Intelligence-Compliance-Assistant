@@ -1,0 +1,35 @@
+# Python bytecode and test/cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local secrets and environment configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local tooling and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated evaluation outputs
+/evaluation/results/*
+!/evaluation/results/.gitkeep
+
+# Local input documents and generated reports
+/uploads/
+/reports/
+*.log
